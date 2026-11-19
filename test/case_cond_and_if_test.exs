@@ -34,6 +34,20 @@ defmodule ExpressionsTest do
   test "the last expression is returned from function blocks" do
     assert test_fn(8) == 37
   end
+
+  test "can use an if / else block" do
+    if test_fn(8) > 30 do
+      assert true
+    else
+      flunk("should not be here")
+    end
+
+    if test_fn(8) < 10 do
+      flunk("should not be here")
+    else
+      assert true
+    end
+  end
 end
 
 defmodule CaseTest do
