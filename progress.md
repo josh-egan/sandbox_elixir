@@ -11,7 +11,8 @@ Working through the [Elixir getting started guide](https://elixir.hexdocs.pm/int
 - [x] [Anonymous functions](https://elixir.hexdocs.pm/anonymous-functions.html) — [anonymous_functions_test.exs](test/anonymous_functions_test.exs)
 - [x] [Binaries, strings, and charlists](https://elixir.hexdocs.pm/binaries-strings-and-charlists.html) — [binaries_strings_and_charlists_test.exs](test/binaries_strings_and_charlists_test.exs)
 - [x] [Keywords and maps](https://elixir.hexdocs.pm/keywords-and-maps.html) — [keywords_and_maps_test.exs](test/keywords_and_maps_test.exs)
+- [x] [Modules and functions](https://elixir.hexdocs.pm/modules-and-functions.html) — [modules_and_functions_test.exs](test/modules_and_functions_test.exs)
 
 ## Up next
 
-- [ ] [Modules and functions](https://elixir.hexdocs.pm/modules-and-functions.html) — [modules_and_functions_test.exs](test/modules_and_functions_test.exs)
+- [ ] [alias, require, and import](https://elixir.hexdocs.pm/alias-require-and-import.html) — [alias_require_and_import_test.exs](test/alias_require_and_import_test.exs)

@@ -107,6 +107,10 @@ defmodule FunctionDefinitionTest do
   end
 end
 
+defmodule TestDefaultArgs do
+  def join(a, b, sep \\ "_"), do: "#{a}#{sep}#{b}"
+end
+
 defmodule DefaultArgumentsTest do
   use ExUnit.Case
 
@@ -116,6 +120,14 @@ defmodule DefaultArgumentsTest do
   # with multiple clauses, declare defaults once in a function head with no body: def join(a, b, sep \\ " "),
   # then name unused args with _ in the clauses: def join(a, b, _sep) when b == "" do a end;
   # a function head can't have patterns or guards
+
+  test "can define a function that applies a default value for missing args" do
+    assert TestDefaultArgs.join("hi", "there") == "hi_there"
+  end
+
+  test "can provide a function with default values an overriding value" do
+    assert TestDefaultArgs.join("you", "great", " are ") == "you are great"
+  end
 end
 
 defmodule UnderstandingAliasesTest do
